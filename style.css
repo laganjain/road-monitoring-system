@@ -1,0 +1,104 @@
+body {
+  font-family: Arial;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  margin: 0;
+}
+
+/* TITLE */
+h1 {
+  text-align: center;
+  margin: 20px;
+  font-size: 28px;
+}
+
+/* GRID */
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+/* CARDS */
+.card {
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 15px #38bdf8;
+}
+
+/* INPUT */
+input, select {
+  width: 90%;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 6px;
+  border: none;
+}
+
+/* BUTTON */
+button {
+  padding: 10px;
+  margin: 5px;
+  background: #38bdf8;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0ea5e9;
+}
+
+/* 🌍 MAP (BIG) */
+.map {
+  grid-column: span 3;
+}
+
+/* 📋 REPORTS (BIG) */
+.reports {
+  grid-column: span 2;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/* 📊 DASHBOARD SMALL */
+.card:nth-child(3) {
+  grid-column: span 1;
+}
+
+/* LIST STYLE */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #334155;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 6px;
+}
+
+/* MAP */
+iframe {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .map, .reports {
+    grid-column: span 1;
+  }
+}
